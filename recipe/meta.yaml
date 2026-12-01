@@ -1,5 +1,5 @@
 {% set name = "stellarmesh" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8d999e1ef022850ed3e4f73f8f65c4682103c5abaf2ac05d4519066084a560ad
+  sha256: 7457fb60434d0ab44fd48507561783128913a129c857eef2ddd6e2f03c1d998e
 
 build:
   number: 0
